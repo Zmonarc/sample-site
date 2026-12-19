@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shamira, off the syllabus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loginScreen">
+  <div class="login-petals" aria-hidden="true">
+    <span>🌸</span><span>🌸</span><span>✿</span><span>🌸</span><span>✿</span><span>🌸</span>
+  </div>
+  <div class="login-card">
+    <div class="login-avatar">🌸</div>
+    <div class="login-greeting">Welcome back</div>
+    <div class="login-subtitle">to Shamira, off the syllabus</div>
+    <form id="loginForm">
+      <label for="loginName">Username</label>
+      <input id="loginName" autocomplete="username" placeholder="Enter your name" value="Guest" required>
+      <button type="submit" class="login-button">Sign in <span>→</span></button>
+    </form>
+    <div class="login-foot">✿ &nbsp; Have a lovely day &nbsp; ✿</div>
+  </div>
+  <div class="login-time"><span id="loginClock"></span><span id="loginDate"></span></div>
+  <div class="login-credit">SHAMIRA, OFF THE SYLLABUS</div>
+</div>
+
+<div id="desktop">
+  <div class="desktop-icons">
+    <button class="icon" data-open="welcome"><span class="emoji">🖥️</span>Welcome</button>
+    <button class="icon" data-open="about"><span class="emoji">✨</span>About Me</button>
+    <button class="icon" data-open="notes"><span class="emoji">📝</span>Notes</button>
+    <button class="icon" data-open="circle"><span class="emoji">👨‍👩‍👧</span>My Circle</button>
+    <button class="icon" data-open="creativehub"><span class="emoji">🎨</span>My Writings</button>
+    <button class="icon" data-open="photos"><span class="emoji">🖼️</span>Photos</button>
+    <button class="icon" data-open="unwind"><span class="emoji">🌿</span>Unwind</button>
+    <button class="icon" data-open="settings"><span class="emoji">⚙️</span>Settings</button>
+    <button class="icon admin-only" data-open="adminwin"><span class="emoji">🛡️</span>Admin</button>
+  </div>
+  <div class="context-hint">Shamira, off the syllabus<br>Click an icon to get started</div>
+
+  <section class="window active" id="welcome">
+    <div class="titlebar"><span>🌸</span><span class="window-title">Welcome</span><div class="win-controls"><button class="minimize" title="Minimize"></button><button class="maximize" title="Maximize"></button><button class="close" title="Close"></button></div></div>
+    <div class="window-body"><h1>Welcome to my desktop.</h1><p>A web experience inspired by the clean look of macOS and the familiar feel of Windows. Open apps, move windows around, and make yourself at home.</p><div class="quick-grid"><div class="tile"><b>🪟 Desktop</b><span>Your own little workspace</span></div><div class="tile"><b>✨ Interactive</b><span>Open, drag and minimize windows</span></div><div class="tile"><b>🌙 Glass UI</b><span>Soft blur and floating panels</span></div></div></div>
+  </section>
+
+  <section class="window" id="about">
+    <div class="titlebar"><span>✨</span><span class="window-title">About Me</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <div class="about-layout">
+        <div class="about-main">
+          <h1>About</h1>
+          <h2 class="about-h">Personal specifications</h2>
+          <div class="spec-device">Shamira 🌸</div>
+          <dl class="spec" id="specPersonal"><dt>Name</dt><dd>Shamira</dd><dt>About</dt><dd>off the syllabus</dd></dl>
+          <button class="spec-btn" data-copy="specPersonal">Copy</button>
+
+          <h2 class="about-h">📱 Contacts</h2>
+          <dl class="spec" id="specContacts"><dt>Instagram</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Facebook</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>WhatsApp</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>TikTok</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Threads</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>LINE</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>X</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+
+          <h2 class="about-h">🎯 Hobbies</h2>
+          <div class="chips"><button class="chip chip-link" data-gen="💃" data-folder="dancing">Dancing</button><button class="chip chip-link" data-gen="🎤" data-folder="singing">Singing</button><button class="chip chip-link" data-gen="🛍️" data-folder="shopping">Shopping</button><button class="chip chip-link" data-gen="🎲" data-folder="family-games">Playing games with my family</button><button class="chip chip-link" data-gen="📚" data-folder="reading">Reading</button><button class="chip chip-link" data-gen="🎬" data-folder="watching">Watching</button><button class="chip chip-link" data-gen="🎮" data-folder="gaming">Playing Mobile Legends, Rainbow Six and Valorant</button><button class="chip chip-link" data-gen="✈️" data-folder="traveling">Traveling</button><button class="chip chip-link" data-gen="💄" data-folder="makeup">Makeup</button></div>
+
+          <h2 class="about-h">⭐ Favorites</h2>
+          <div class="chips"><button class="chip chip-link" data-gen="🎤" data-id="fav-0" data-folder="fav-kpop-group" data-rows="Answer|Why I love it" data-prefill="Seventeen">K-pop group</button><button class="chip chip-link" data-gen="🎬" data-id="fav-1" data-folder="fav-movie" data-rows="Answer|Why I love it">Movie</button><button class="chip chip-link" data-gen="📺" data-id="fav-2" data-folder="fav-series" data-rows="Answer|Why I love it">Series</button><button class="chip chip-link" data-gen="🎨" data-id="fav-3" data-folder="fav-color" data-rows="Answer|Why I love it">Color</button><button class="chip chip-link" data-gen="🌟" data-id="fav-4" data-folder="fav-actor" data-rows="Answer|Why I love it">Actor &amp; actress</button><button class="chip chip-link" data-gen="🎵" data-id="fav-5" data-folder="fav-singer" data-rows="Answer|Why I love it">Singer and music</button><button class="chip chip-link" data-gen="📖" data-id="fav-6" data-folder="fav-book" data-rows="Answer|Why I love it">Book</button></div>
+
+          <h2 class="about-h">🧠 Skills</h2>
+          <div class="chips"><button class="chip chip-link" data-gen="💬" data-id="skl-0" data-folder="skills-soft" data-rows="Level|Examples">Soft skills</button><button class="chip chip-link" data-gen="🛠️" data-id="skl-1" data-folder="skills-hard" data-rows="Level|Examples">Hard skills</button></div>
+
+          <h2 class="about-h">🚫 Dislikes</h2>
+          <div class="chips"><button class="chip chip-link" data-gen="🥦" data-kind="dislike" data-folder="vegetables">Vegetables</button><button class="chip chip-link" data-gen="📉" data-kind="dislike" data-folder="plots">Badly written plots</button></div>
+
+          </div>
+
+        <aside class="about-side">
+          <div class="side-title">Photo</div>
+          <label class="about-photo" title="Click to change photo">
+            <img id="aboutPhoto" src="shamira.jpg" alt="Shamira">
+            <span class="about-photo-fallback" id="aboutPhotoFallback">🌸<small>Click to add photo</small></span>
+            <input type="file" id="aboutPhotoInput" accept="image/*" hidden>
+          </label>
+          <div class="side-caption">Shamira, off the syllabus</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="window" id="notes">
+    <div class="titlebar"><span>📝</span><span class="window-title">Notes</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body"><h1>Quick Notes</h1><p>Write something here. Your note stays visible while this page is open.</p><textarea placeholder="Type your notes..." style="width:100%;height:180px;resize:vertical;border-radius:10px;padding:13px;background:#ffffff12;color:white;border:1px solid var(--line);font:inherit"></textarea></div>
+  </section>
+
+  <section class="window" id="circle">
+    <div class="titlebar"><span>👨‍👩‍👧</span><span class="window-title">My Circle &amp; Story</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🌳 Shamira's Tree</h1>
+      <p>The people who make up my story.</p>
+      <div class="chips"><button class="chip chip-link" data-people="👨‍👩‍👧" data-folder="family">My family</button><button class="chip chip-link" data-people="🧑‍🤝‍🧑" data-folder="friends">My friends</button><button class="chip chip-link" data-people="⛪" data-folder="churchmates">Churchmates</button></div>
+    </div>
+  </section>
+
+  <section class="window" id="creativehub">
+    <div class="titlebar"><span>🎨</span><span class="window-title">My Writings</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>✍️ My Writings</h1>
+    </div>
+  </section>
+
+  <section class="window" id="photos">
+    <div class="titlebar"><span>🖼️</span><span class="window-title">Photos</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>Photos 🖼️</h1>
+      <div class="app-launcher" style="margin:12px 0 0 0;justify-content:flex-start">
+        <button class="app-launcher-btn" onclick="openApp('pictures')"><span class="app-launcher-icon">🖼️</span>Favorite Pictures</button>
+        <button class="app-launcher-btn" onclick="openApp('memories')"><span class="app-launcher-icon">💭</span>Memories</button>
+      </div>
+
+      <div id="app-contents">
+        <div class="app-section" id="pictures-app">
+          <h2>Favorite Pictures</h2>
+          <div class="pic-grid">
+            <div class="pic">📷</div>
+            <div class="pic">📷</div>
+            <div class="pic">📷</div>
+            <div class="pic">📷</div>
+            <div class="pic">📷</div>
+            <div class="pic">📷</div>
+          </div>
+          <p style="margin-top:10px;font-size:12px;color:#bdc7da;">Tap to add photos</p>
+        </div>
+
+        <div class="app-section" id="memories-app">
+          <h2>Memories</h2>
+          <ul class="about-list">
+            <li><span>Favorite memory</span><span class="val" contenteditable="true">Click to edit...</span></li>
+            <li><span>Embarrassing memory</span><span class="val" contenteditable="true">Click to edit...</span></li>
+          </ul>
+          <p style="margin-top:10px;font-size:12px;color:#bdc7da;">Click any memory to edit</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="window" id="unwind">
+    <div class="titlebar"><span>🌿</span><span class="window-title">Unwind</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🌿 Unwind</h1>
+      <h2 class="about-h">Unwinding</h2>
+      <div class="chips"><button class="chip chip-link" data-open="un-travel">🧳 Traveling</button><button class="chip chip-link" data-open="un-games">🎮 Mobile Legends, Valorant and Roblox</button><button class="chip chip-link" data-open="un-museum">🏛️ Going to museums</button></div>
+      <h2 class="about-h">🎧 Listening To</h2>
+      <div class="chips"><button class="chip chip-link" data-open="un-broadway">🎭 Broadway music</button><button class="chip chip-link" data-open="un-kpop">🎤 K-pop</button><button class="chip chip-link" data-open="un-opm">🎶 OPM</button></div>
+    </div>
+  </section>
+
+  <section class="window" id="un-travel" data-folder="unwind-traveling">
+    <div class="titlebar"><span>🧳</span><span class="window-title">Traveling</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🧳 Traveling</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite place</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Next trip</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Best trip memory</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="un-games" data-folder="unwind-gaming">
+    <div class="titlebar"><span>🎮</span><span class="window-title">Games</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🎮 Games</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite game</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Main hero / agent</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Rank</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="un-museum" data-folder="unwind-museums">
+    <div class="titlebar"><span>🏛️</span><span class="window-title">Museums</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🏛️ Museums</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite museum</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Favorite exhibit</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Want to visit</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="un-broadway" data-folder="broadway">
+    <div class="titlebar"><span>🎭</span><span class="window-title">Broadway</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🎭 Broadway</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite musical</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Favorite song</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Dream show</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="un-kpop" data-folder="kpop">
+    <div class="titlebar"><span>🎤</span><span class="window-title">K-pop</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🎤 K-pop</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite group</dt><dd class="ed" contenteditable="true">Seventeen</dd><dt>Favorite song</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Favorite album</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="un-opm" data-folder="opm">
+    <div class="titlebar"><span>🎶</span><span class="window-title">OPM</span><div class="win-controls"><button class="minimize" title="Minimize" aria-label="Minimize"></button><button class="maximize" title="Maximize" aria-label="Maximize"></button><button class="close" title="Close" aria-label="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🎶 OPM</h1>
+      <p class="ed ph" contenteditable="true" style="margin-bottom:16px">Click to write something...</p>
+      <dl class="spec"><dt>Favorite artist</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Favorite song</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd><dt>Favorite album</dt><dd class="ed ph" contenteditable="true">Click to edit...</dd></dl>
+    </div>
+  </section>
+
+  <section class="window" id="settings">
+    <div class="titlebar"><span>⚙️</span><span class="window-title">Settings</span><div class="win-controls"><button class="minimize" title="Minimize"></button><button class="maximize" title="Maximize"></button><button class="close" title="Close"></button></div></div>
+    <div class="window-body">
+      <h1>⚙️ Settings</h1>
+      <h2 class="about-h">Performance</h2>
+      <button class="spec-btn" id="setLite"></button>
+      <p class="hint">Lite mode removes blur, shadows and animations. Best for low-end PCs.</p>
+      <h2 class="about-h">Theme</h2>
+      <div class="chips"><button class="chip chip-link" data-theme="rose">🌸 Rose</button><button class="chip chip-link" data-theme="lavender">💜 Lavender</button><button class="chip chip-link" data-theme="night">🌙 Night</button><button class="chip chip-link" data-theme="student">🎒 Behind the scenes of a student</button></div>
+      <h2 class="about-h">Desktop</h2>
+      <button class="spec-btn" id="setPetals"></button>
+    </div>
+  </section>
+
+  <section class="window" id="adminwin">
+    <div class="titlebar"><span>🛡️</span><span class="window-title">Admin</span><div class="win-controls"><button class="minimize" title="Minimize"></button><button class="maximize" title="Maximize"></button><button class="close" title="Close"></button></div></div>
+    <div class="window-body">
+      <h1>🛡️ Admin</h1>
+      <p>Manage saved data stored in this browser.</p>
+      <button class="spec-btn" id="adminExport">Export data</button>
+      <button class="spec-btn" id="adminReset">Reset all saved data</button>
+    </div>
+  </section>
+
+  <div id="startMenu">
+    <input class="start-search" placeholder="Search apps..." id="appSearch">
+    <div class="start-heading">APPLICATIONS</div>
+    <div class="app-list">
+      <button class="app" data-open="welcome"><span>🖥️</span>Welcome</button>
+      <button class="app" data-open="about"><span>✨</span>About Me</button>
+      <button class="app" data-open="notes"><span>📝</span>Notes</button>
+      <button class="app" data-open="circle"><span>👨‍👩‍👧</span>My Circle &amp; Story</button>
+      <button class="app" data-open="creativehub"><span>🎨</span>My Writings</button>
+      <button class="app" data-open="photos"><span>🖼️</span>Photos</button>
+      <button class="app" data-open="unwind"><span>🌿</span>Unwind</button>
+      <button class="app" data-open="settings"><span>⚙️</span>Settings</button>
+      <button class="app admin-only" data-open="adminwin"><span>🛡️</span>Admin</button>
+    </div>
+    <div class="start-footer">
+      <div class="user-chip"><span class="user-avatar" id="userAvatar">🌸</span><div><b id="userName">Guest</b><small id="userRole">Standard account</small></div></div>
+      <form id="adminForm" class="admin-form" hidden><input id="adminUser" placeholder="Username" autocomplete="off"><input type="password" id="adminPass" placeholder="Admin password" autocomplete="off"><button class="start-btn">OK</button></form>
+      <div class="start-actions">
+        <button class="start-btn" id="adminBtn">🛡️ Login as admin</button>
+        <button class="app-launcher-btn danger" id="signOutBtn">⏻ Sign out</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <div class="taskbar">
+    <div class="task-left"><button class="task-btn" title="Widgets">☁️</button></div>
+    <div class="task-apps" id="taskApps"></div>
+    <div class="task-center"><button class="task-btn" id="startBtn" title="Start">⊞</button><div class="search-pill" id="searchOpen">🔎 <span>Search</span></div><button class="app-launcher-btn" data-open="circle" title="My Circle &amp; Story">👨‍👩‍👧</button><button class="app-launcher-btn" data-open="creativehub" title="My Writings">🎨</button><button class="app-launcher-btn" data-open="photos" title="Photos">🖼️</button></div>
+    <div class="task-right"><button class="app-launcher-btn" title="Wi-Fi">◉</button><button class="app-launcher-btn" title="Volume">🔊</button><div class="clock"><div id="time"></div><div id="date"></div></div></div>
+  </div>
+</div>
+
+<script src="media.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
