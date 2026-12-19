@@ -1,3 +1,4 @@
+/* ✏️ EDIT: main colors of the site (accent, text, glass panels). Use any hex color. */
 :root{--glass:rgba(110,48,82,.72);--line:rgba(255,255,255,.3);--text:#fff;--muted:#ffe4ef;--accent:#ff9fc8}
 *{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;font-family:Inter,"Segoe UI",system-ui,sans-serif;color:var(--text);background:#17243b}
 #desktop{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(135deg,rgba(255,239,247,.18),rgba(116,48,83,.18)),radial-gradient(ellipse at 78% 18%,#fff7fb 0%,#f8c9df 22%,transparent 48%),radial-gradient(ellipse at 18% 82%,#f3a9cb 0%,#d77fae 26%,transparent 56%),linear-gradient(135deg,#f7d8e7,#d98eb5 55%,#9e628f)}
@@ -11,7 +12,7 @@
 .task-btn{border:0;color:white;background:rgba(255,255,255,.09);height:42px;min-width:42px;border-radius:11px;cursor:pointer;font-size:19px}.task-btn:hover{background:rgba(255,255,255,.2)}
 .search-pill{height:38px;width:190px;border-radius:22px;background:rgba(255,255,255,.14);display:flex;align-items:center;padding:0 13px;gap:8px;font-size:13px;color:#e5e7eb;cursor:pointer}
 .clock{text-align:right;font-size:12px;line-height:1.45;padding:0 8px;white-space:nowrap}
-.window{position:absolute;z-index:10;left:50%;top:46%;transform:translate(-50%,-50%);width:min(650px,calc(100vw - 30px));height:min(430px,calc(100vh - 115px));background:rgba(116,58,88,.84);backdrop-filter:blur(28px);border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 70px #0006;overflow:hidden;display:none;resize:both;min-width:280px;min-height:190px}
+.window{position:absolute;z-index:10;left:50%;top:calc(50% - 32px);transform:translate(-50%,-50%);width:min(650px,calc(100vw - 30px));height:min(430px,calc(100vh - 115px));background:rgba(116,58,88,.84);backdrop-filter:blur(28px);border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 70px #0006;overflow:hidden;display:none;resize:both;min-width:280px;min-height:190px}
 .window.active{display:flex;flex-direction:column}.titlebar{height:46px;flex:none;display:flex;align-items:center;padding:0 14px;border-bottom:1px solid var(--line);cursor:grab;user-select:none;gap:10px}.titlebar:active{cursor:grabbing}.window-title{font-size:13px;font-weight:600;flex:1}.win-controls{display:flex;gap:8px}.win-controls button{border:0;width:12px;height:12px;border-radius:50%;padding:0;cursor:pointer}.close{background:#ff6259}.minimize{background:#ffbd44}.maximize{background:#30c85a}
 .window-body{padding:22px;overflow:auto;flex:1;color:#e9edf7}.window-body h1{font-size:25px;margin:0 0 8px}.window-body p{color:#c4cde0;line-height:1.6}.quick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;margin-top:20px}.tile{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.1);padding:16px;border-radius:12px}.tile b{display:block;margin-bottom:6px}.tile span{font-size:12px;color:#bdc7da}
 #startMenu{position:absolute;z-index:999;bottom:74px;left:50%;transform:translateX(-50%);width:min(520px,calc(100vw - 24px));padding:20px;background:rgba(116,58,88,.84);backdrop-filter:blur(30px);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px #0007;display:none;max-height:calc(100vh - 92px);overflow:auto}
@@ -30,7 +31,7 @@
 #loginName{width:100%;padding:13px 14px;border:1px solid #ffffff9c;border-radius:11px;background:#fff3;color:#fff;font:inherit;outline:none}
 #loginName::placeholder{color:#ffedf5a8}#loginName:focus{border-color:#fff;box-shadow:0 0 0 3px #fff3}
 .login-button{width:100%;margin-top:13px;padding:13px;border:0;border-radius:11px;background:linear-gradient(100deg,#fff4f9,#ffe0ed);color:#a64e78;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 7px 20px #783e5d30}
-.login-button:hover{filter:brightness(1.04);transform:translateY(-1px)}.login-button span{float:right;font-size:18px;line-height:14px}
+.login-button:hover{filter:brightness(1.04);transform:translateY(-1px)}.login-button .arrow{float:right;font-size:18px;line-height:14px}
 .login-foot{font-size:11px;color:#fff0f6;margin-top:23px;letter-spacing:.5px}
 .login-time{position:absolute;left:35px;bottom:30px;display:flex;flex-direction:column;text-shadow:0 2px 12px #713c5b55}
 #loginClock{font-size:clamp(35px,6vw,60px);font-weight:300;letter-spacing:-2px}#loginDate{font-size:14px}
@@ -102,7 +103,7 @@ body.login-open{overflow:hidden}
 .about-list .val{color:#bdc7da;text-align:right}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:7px 13px;font-size:12.5px;color:#fff}
-.pic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px}
+.pic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px;justify-content:center}
 .pic{aspect-ratio:1;display:grid;place-items:center;border:1px dashed rgba(255,255,255,.35);border-radius:10px;font-size:26px;color:#ffffffa0;overflow:hidden}
 .pic img{width:100%;height:100%;object-fit:cover}
 @media(max-width:600px){.login-time{left:18px;bottom:18px}.login-credit{right:16px;bottom:22px;font-size:8px}.login-card{padding:28px 24px 22px}}
@@ -154,6 +155,10 @@ body.login-open{overflow:hidden}
 /* Clickable chips */
 button.chip{font:inherit;font-size:12.5px;cursor:pointer;transition:background .15s,transform .15s}
 button.chip:hover{background:rgba(255,255,255,.26);transform:translateY(-1px)}
+#langChips button.chip.on{background:rgba(255,211,230,.55);border-color:#ffd3e6;font-weight:600}
+body[data-theme=lavender] #langChips button.chip.on{background:rgba(205,189,245,.6);border-color:#cdbdf5}
+body[data-theme=night] #langChips button.chip.on{background:rgba(255,211,230,.4);border-color:#ff9ecf}
+body[data-theme=student] #langChips button.chip.on{background:#ffe66d;color:#3b3320;border-color:#ffe66d}
 .window-body p.ed{cursor:text;border-radius:6px;padding:4px 6px;margin-left:-6px;outline:none}
 .window-body p.ed:hover,.window-body p.ed:focus{background:rgba(255,255,255,.1)}
 .window-body p.ph{color:#ffffff80}
@@ -203,7 +208,7 @@ body[data-theme=night].lite .taskbar{background:rgb(18,20,40)}
 /* Petals, hints, admin */
 #petalLayer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 #petalLayer span{position:absolute;top:-40px;opacity:.7;animation:petalFall linear infinite}
-@keyframes petalFall{to{transform:translate(60px,110vh) rotate(360deg)}}
+@keyframes petalFall{0%{transform:translate(0,0) rotate(0deg);opacity:0}10%{opacity:.8}50%{transform:translate(45px,55vh) rotate(180deg)}100%{transform:translate(-25px,112vh) rotate(360deg);opacity:.25}}
 .hint{font-size:12px;color:#ffffffa0;margin:8px 0}
 .admin-only{display:none!important}
 body.is-admin .admin-only{display:flex!important}
@@ -265,7 +270,8 @@ body.is-admin .name-x{display:inline}
 #startMenu{width:min(560px,calc(100vw - 24px))}
 .app-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
 .app{flex-direction:column;justify-content:center;gap:6px;text-align:center;padding:14px 6px;font-size:12px;border-radius:12px;background:rgba(255,255,255,.06)}
-.app span{font-size:28px;width:auto}
+.app span:first-child{font-size:28px;width:auto}
+.app span:last-child{font-size:12px;width:auto;line-height:1.25}
 .app:hover{background:rgba(255,255,255,.18)}
 #startBtn.open{background:rgba(255,255,255,.25)}
 
@@ -305,6 +311,28 @@ body[data-theme=student] .chip{border-style:dashed}
 #lightbox.show{display:flex}
 #lightbox img{max-width:94vw;max-height:94vh;border-radius:8px}
 
+/* Memories slideshow */
+.memory-slide{position:relative;width:100%;max-width:420px;margin:10px auto 16px;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#0003;box-shadow:0 8px 24px #0004}
+.memory-slide .mslide-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s;cursor:zoom-in}
+.memory-slide .mslide-img.active{opacity:1}
+
+/* General slide rules (all slideshow containers) */
+.slide{position:relative;overflow:hidden}
+.slide .mslide-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s;cursor:zoom-in}
+.slide .mslide-img.active{opacity:1}
+
+/* Photos slideshow host */
+.photo-slide-host{width:100%;max-width:420px;margin:10px auto 16px;aspect-ratio:16/10;border-radius:14px;background:#0003;box-shadow:0 8px 24px #0004}
+
+/* Win-photo slide: remove fixed height, let aspect-ratio control it */
+.win-photo.slide{height:auto;aspect-ratio:16/10;margin:10px auto 16px}
+.mslide-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.35);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0;transition:background .15s}
+.mslide-btn:hover{background:rgba(0,0,0,.6)}
+.mslide-btn.prev{left:8px}.mslide-btn.next{right:8px}
+.mslide-dots{position:absolute;bottom:8px;left:0;right:0;z-index:3;display:flex;gap:6px;justify-content:center}
+.mslide-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45);cursor:pointer;transition:background .2s,transform .2s}
+.mslide-dot.active{background:#fff;transform:scale(1.2)}
+
 /* My Writings list */
 .works-list{display:grid;gap:10px;margin-top:10px}
 .work-card{text-align:left;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:#fff;font:inherit;cursor:pointer}
@@ -312,6 +340,7 @@ body[data-theme=student] .chip{border-style:dashed}
 .work-card b{font-size:16px}
 .work-kind{font-size:12px;color:#ffd3e6}
 .work-ex{font-size:12.5px;color:#cbd5e1}
+.work-badge{font-size:10px;background:rgba(255,229,109,.2);color:#ffe56d;padding:2px 8px;border-radius:10px;align-self:flex-start;margin-top:4px}
 .work-title{font-size:22px;margin:16px 0 4px}
 .work-text{white-space:pre-wrap;line-height:1.75;font-size:15px;margin:14px 0;max-width:62ch;color:#fff}
 .reading .works-list,.reading .work-form{display:none!important}
@@ -329,3 +358,119 @@ body[data-theme=student] .work-kind{color:#ffe66d}
 .contact-edit{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:6px;cursor:pointer;padding:1px 8px;font-size:13px}
 .contact-form{display:flex;flex-wrap:wrap;gap:6px;width:100%}.contact-form[hidden]{display:none}
 .contact-form input{flex:1 1 140px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#ffffff15;color:#fff;font:inherit;font-size:12.5px}
+
+
+/* polish: slideshows always fit fully inside the window, windows a bit taller */
+.photo-slide-host,.win-photo.slide,.memory-slide{max-width:min(420px,100%,max(220px,calc((100vh - 360px)*1.6)))}
+.window{height:min(500px,calc(100vh - 100px))}
+.window.active{animation:winIn .18s ease-out}
+
+
+/* picture details window */
+#picinfo{width:min(460px,calc(100vw - 30px));height:min(560px,calc(100vh - 100px))}
+.picinfo-img{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:12px;box-shadow:0 8px 24px #0004;cursor:zoom-in;margin-bottom:14px;background:#0003}
+.picinfo-desc{min-height:70px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.09);line-height:1.65;white-space:pre-wrap;outline:none;color:#e9edf7}
+.picinfo-desc.ph{color:#ffffff80}
+.picinfo-desc[contenteditable=true]{cursor:text}
+.picinfo-desc[contenteditable=true]:focus{background:rgba(255,255,255,.15)}
+.mslide-img{cursor:pointer}
+
+body.is-admin #picChange.no-change{display:none!important}
+#picChange{margin-top:10px}
+.slide .mslide-img:not(.active),.memory-slide .mslide-img:not(.active){pointer-events:none}
+.win-photo.has,.pic:has(img),.about-photo:not(.empty){cursor:pointer}
+
+/* poem / story reader windows */
+.window.reader{width:min(520px,calc(100vw - 30px));height:min(540px,calc(100vh - 100px))}
+.window.reader .work-title{margin-top:4px}
+
+/* My Writings filter */
+.filter-buttons{display:flex;gap:8px;margin:0 0 10px}
+.filter-btn{border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.35);color:inherit;padding:5px 14px;border-radius:999px;cursor:pointer;font:inherit}
+.filter-btn.on{background:#ff7eb6;color:#fff;border-color:#ff7eb6}
+.picinfo-vid{display:block;width:100%;max-height:260px;border-radius:12px;box-shadow:0 8px 24px #0004;margin-bottom:14px;background:#000}
+.picinfo-vid[hidden],.picinfo-img[hidden]{display:none}
+
+/* Highlights: one featured video + grid */
+.highlights{margin:14px 0 6px}
+.highlights .vid-highlight{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 24px #0004;margin-bottom:10px}
+.highlights .vids-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.highlights .vid-item{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 4px 14px #0003}
+.highlights video,.highlights img{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
+.vid-play{position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;pointer-events:none;padding-left:3px;box-sizing:border-box}
+.vid-item .vid-play{width:30px;height:30px;font-size:12px}
+
+/* Names as polaroid tiles */
+.polaroids{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:22px 16px;padding:14px 4px 8px}
+.polaroid{position:relative;margin:0;padding:8px 8px 10px;background:#fffdf8;border-radius:3px;box-shadow:0 6px 16px #0005;transform:rotate(var(--rot,0deg));transition:transform .2s,box-shadow .2s}
+.polaroid:hover{transform:rotate(0deg) translateY(-4px) scale(1.04);box-shadow:0 12px 24px #0006;z-index:2}
+.pol-photo{aspect-ratio:1/1;border-radius:2px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,hsl(var(--h) 80% 82%),hsl(calc(var(--h) + 40) 75% 68%));box-shadow:inset 0 0 0 1px #0001}
+.pol-photo span{font-size:44px;font-weight:700;color:#fff;text-shadow:0 2px 6px #0004;font-family:"Segoe Print","Comic Sans MS",cursive,sans-serif}
+.polaroid figcaption{margin-top:8px;text-align:center;color:#4a2f3d;font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive,sans-serif;font-size:15px;line-height:1.2;overflow-wrap:anywhere}
+.pol-tape{position:absolute;top:-9px;left:50%;width:46px;height:16px;margin-left:-23px;background:rgba(255,200,220,.75);transform:rotate(-3deg);box-shadow:0 1px 3px #0003}
+.polaroid .name-x{position:absolute;top:-8px;right:-8px;width:22px;height:22px;margin:0;border-radius:50%;background:#e0457b;color:#fff;font-size:14px;line-height:22px;text-align:center;box-shadow:0 2px 6px #0004}
+body.is-admin .polaroid .name-x{display:block}
+
+
+/* ===== Theme designs v2 (accent colors + richer backgrounds) ===== */
+body{--acc:#ff9fc8;--acc2:#ffd3e6;--win-a:rgba(132,66,100,.9);--win-b:rgba(96,44,74,.9);--bar:rgba(105,48,79,.66)}
+body[data-theme=lavender]{--acc:#d7c8ff;--acc2:#efe7ff;--win-a:rgba(92,70,146,.9);--win-b:rgba(58,42,102,.92);--bar:rgba(58,42,100,.7)}
+body[data-theme=night]{--acc:#9fb4ff;--acc2:#ffc2e2;--win-a:rgba(40,46,86,.93);--win-b:rgba(20,23,50,.95);--bar:rgba(14,16,38,.82)}
+body[data-theme=student]{--acc:#ffe66d;--acc2:#fff3a8;--win-a:rgba(46,78,70,.96);--win-b:rgba(30,54,48,.96);--bar:rgba(28,46,42,.94)}
+body[data-theme] .window,body[data-theme] #startMenu{background:linear-gradient(160deg,var(--win-a),var(--win-b))}
+body[data-theme] .taskbar{background:var(--bar)}
+body[data-theme] .about-h{border-left-color:var(--acc)}
+body[data-theme] .task-app.on{border-bottom-color:var(--acc2)}
+body[data-theme] .window.focused{box-shadow:0 26px 70px #0007,0 0 0 1px var(--acc)}
+body[data-theme] .titlebar{background:linear-gradient(rgba(255,255,255,.14),rgba(255,255,255,0))}
+body[data-theme] .chip:hover{background:rgba(255,255,255,.22);border-color:var(--acc)}
+body[data-theme] :focus-visible{outline-color:var(--acc)}
+body[data-theme] .spec dt,body[data-theme] .side-title,body[data-theme] .app-section h2{color:var(--acc2)}
+body.lite[data-theme] .window,body.lite[data-theme] #startMenu{background:var(--win-b)}
+
+/* Rose: soft sakura glow */
+body[data-theme=rose] #desktop{background:radial-gradient(circle at 12% 12%,rgba(255,255,255,.45) 0,transparent 22%),radial-gradient(ellipse at 82% 16%,#fff7fb 0%,#f8c9df 22%,transparent 50%),radial-gradient(ellipse at 20% 85%,#f09ac0 0%,#d77fae 28%,transparent 58%),linear-gradient(135deg,#f9dfeb,#dc91b9 52%,#9a5a8a)}
+
+/* Lavender: dreamy aurora */
+body[data-theme=lavender] #desktop{background:radial-gradient(ellipse at 85% 10%,#ffffff 0%,#e4d9ff 18%,transparent 46%),radial-gradient(ellipse at 10% 20%,rgba(255,196,230,.55) 0%,transparent 40%),radial-gradient(ellipse at 22% 88%,#a98cf0 0%,#7e63c8 30%,transparent 60%),radial-gradient(ellipse at 75% 80%,rgba(120,180,255,.35) 0%,transparent 45%),linear-gradient(135deg,#dccff8,#8d76cc 55%,#523f8a)}
+
+/* Night: stars + moon glow */
+body[data-theme=night] #desktop{background:radial-gradient(circle at 82% 16%,#fff6d6 0,#fff6d6 1.6%,rgba(255,246,214,.35) 2.4%,transparent 9%),radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent 60%),radial-gradient(1px 1px at 28% 64%,#fff,transparent 60%),radial-gradient(1.5px 1.5px at 41% 12%,#fff,transparent 60%),radial-gradient(1px 1px at 57% 38%,#fff,transparent 60%),radial-gradient(1.5px 1.5px at 66% 78%,#fff,transparent 60%),radial-gradient(1px 1px at 74% 52%,#fff,transparent 60%),radial-gradient(1.5px 1.5px at 90% 70%,#fff,transparent 60%),radial-gradient(1px 1px at 8% 80%,#fff,transparent 60%),radial-gradient(1px 1px at 48% 90%,#fff,transparent 60%),radial-gradient(ellipse at 20% 100%,rgba(120,80,200,.35),transparent 55%),linear-gradient(160deg,#1c2142,#0e1124 60%,#05060f)}
+body[data-theme=night] .window{border-color:rgba(159,180,255,.35)}
+body[data-theme=night] #petalLayer span{filter:drop-shadow(0 0 6px rgba(255,236,160,.7))}
+
+/* Student: chalkboard windows on notebook paper */
+body[data-theme=student] .window{border:2px solid rgba(255,255,255,.5);box-shadow:0 18px 50px #0005,inset 0 0 0 4px rgba(46,78,70,.9),inset 0 0 0 5px rgba(255,255,255,.18)}
+body[data-theme=student] .titlebar{background:rgba(0,0,0,.14)}
+
+/* Start menu polish */
+.start-search::placeholder{color:rgba(255,255,255,.7)}
+.app-list .app{min-height:92px}
+
+/* Petals keep falling even when the OS asks for reduced motion (turn off in Settings > Petals) */
+#petalLayer span{animation-name:petalFall!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important;animation-duration:var(--d,12s)!important;animation-delay:var(--dl,0s)!important}
+
+/* clickable polaroid names + person window */
+.polaroid{cursor:pointer}
+.polaroid:focus-visible{outline:2px solid var(--acc,#ff9fc8);outline-offset:4px}
+.pol-photo{overflow:hidden}
+.pol-photo img{width:100%;height:100%;object-fit:cover;display:block}
+#person{width:min(380px,calc(100vw - 30px));height:min(600px,calc(100vh - 100px))}
+.pp-card{position:relative;width:min(270px,86%);margin:14px auto 10px;padding:14px 14px 20px;background:#fffdf8;border-radius:3px;box-shadow:0 12px 30px #0006;transform:rotate(-2.2deg)}
+.pp-photo{--h:330;aspect-ratio:1/1;border-radius:2px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,hsl(var(--h) 80% 82%),hsl(calc(var(--h) + 40) 75% 68%));box-shadow:inset 0 0 0 1px #0001}
+.pp-photo img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.pp-photo.noimg span{font-size:96px;font-weight:700;color:#fff;text-shadow:0 3px 10px #0004;font-family:"Segoe Print","Comic Sans MS",cursive,sans-serif}
+.pp-name{margin-top:12px;text-align:center;color:#4a2f3d;font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive,sans-serif;font-size:24px;overflow-wrap:anywhere}
+.pp-group{text-align:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#ffe4ef);margin:6px 0 12px}
+.pp-note{min-height:56px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.09);line-height:1.65;white-space:pre-wrap;outline:none;text-align:center}
+.pp-note:empty{display:none}
+.pp-note.ph{color:#ffffff80}
+.pp-note[contenteditable=true]{cursor:text;display:block}
+.pp-note[contenteditable=true]:focus{background:rgba(255,255,255,.15)}
+#person .wf-btns{margin-top:12px;justify-content:center;gap:8px}
+
+/* Photos + Memories: thumbnail grid (no slideshow) */
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;width:100%;margin:10px 0 16px;max-width:none;aspect-ratio:auto;background:none;box-shadow:none;border-radius:0;overflow:visible}
+.photo-grid-host{margin:10px 0 16px}
+.pgrid-img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:12px;box-shadow:0 4px 14px #0004;cursor:pointer;transition:transform .18s,box-shadow .18s;background:#0003}
+.pgrid-img:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 10px 22px #0006}
