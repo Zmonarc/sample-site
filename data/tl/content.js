@@ -1,8 +1,9 @@
-// Tagalog data - translate the text in this file by hand (it is NOT auto-translated).
-// Anything you leave blank ("") falls back to the English file, so you can translate a little at a time.
+// TL data - translate by hand (not auto-translated). A blank "" falls back to English.
 /* ==========================================================
    PAGE TEXT
-   Editable text for every clickable box on the page.
+   The words inside every box you can click and edit
+   (About Me contacts, Hobbies, Favorites, Skills, Dislikes,
+   Unwind, Memories, and the people lists).
 
    Example:   "Favorite song": "Dynamite",
 
@@ -19,13 +20,13 @@
 
    Save the file, then refresh the page.
 
-   Note: text typed on the page (as admin) overrides this
-   file. Use Admin > "Reset all saved data" to go back.
+   Note: text typed on the page (as admin) wins over this
+   file. Use Admin > "Reset all saved data" to go back to
+   this file.
    ========================================================== */
 window.CONTENT = {
 
   // ---------- ABOUT ME ----------
-  // Contact info and social links.
   "about": {
     "Instagram name": "",
     "Instagram link": "",
@@ -44,14 +45,12 @@ window.CONTENT = {
   },
 
   // ---------- PHOTOS ----------
-  // Prompts for memory captions in the photos section.
   "photos": {
     "Favorite memory": "",
     "Embarrassing memory": "",
   },
 
   // ---------- TRAVELING  (Unwind) ----------
-  // Prompts for traveling memories.
   "un-travel": {
     "Intro": "",
     "Favorite place": "",
@@ -60,7 +59,6 @@ window.CONTENT = {
   },
 
   // ---------- GAMES  (Unwind) ----------
-  // Prompts for games preferences.
   "un-games": {
     "Intro": "",
     "Favorite game": "",
@@ -69,7 +67,6 @@ window.CONTENT = {
   },
 
   // ---------- MUSEUMS  (Unwind) ----------
-  // Prompts for museum preferences.
   "un-museum": {
     "Intro": "",
     "Favorite museum": "",
@@ -78,7 +75,6 @@ window.CONTENT = {
   },
 
   // ---------- BROADWAY  (Unwind) ----------
-  // Prompts for Broadway/musical preferences.
   "un-broadway": {
     "Intro": "",
     "Favorite musical": "",
@@ -87,7 +83,6 @@ window.CONTENT = {
   },
 
   // ---------- K-POP  (Unwind) ----------
-  // Favorite group pre-filled as "Seventeen".
   "un-kpop": {
     "Intro": "",
     "Favorite group": "Seventeen",
@@ -96,7 +91,6 @@ window.CONTENT = {
   },
 
   // ---------- OPM  (Unwind) ----------
-  // Prompts for OPM artist preferences.
   "un-opm": {
     "Intro": "",
     "Favorite artist": "",
@@ -105,7 +99,6 @@ window.CONTENT = {
   },
 
   // ---------- DANCING  (Hobbies) ----------
-  // What you love about dancing and favorite moments.
   "gen-0": {
     "Intro": "",
     "Why I love it": "",
@@ -113,7 +106,6 @@ window.CONTENT = {
   },
 
   // ---------- SINGING  (Hobbies) ----------
-  // What you love about singing and favorite moments.
   "gen-1": {
     "Intro": "",
     "Why I love it": "",
@@ -121,7 +113,6 @@ window.CONTENT = {
   },
 
   // ---------- SHOPPING  (Hobbies) ----------
-  // What you love about shopping and favorite moments.
   "gen-2": {
     "Intro": "",
     "Why I love it": "",
@@ -129,7 +120,6 @@ window.CONTENT = {
   },
 
   // ---------- PLAYING GAMES WITH MY FAMILY  (Hobbies) ----------
-  // What you love about playing games with family.
   "gen-3": {
     "Intro": "",
     "Why I love it": "",
@@ -137,7 +127,6 @@ window.CONTENT = {
   },
 
   // ---------- READING  (Hobbies) ----------
-  // What you love about reading and favorite moments.
   "gen-4": {
     "Intro": "",
     "Why I love it": "",
@@ -145,7 +134,6 @@ window.CONTENT = {
   },
 
   // ---------- WATCHING  (Hobbies) ----------
-  // What you love about watching movies/TV.
   "gen-5": {
     "Intro": "",
     "Why I love it": "",
@@ -153,7 +141,6 @@ window.CONTENT = {
   },
 
   // ---------- PLAYING MOBILE LEGENDS, RAINBOW SIX AND VALORANT  (Hobbies) ----------
-  // What you love about these mobile games.
   "gen-6": {
     "Intro": "",
     "Why I love it": "",
@@ -161,7 +148,6 @@ window.CONTENT = {
   },
 
   // ---------- TRAVELING  (Hobbies) ----------
-  // What you love about traveling.
   "gen-7": {
     "Intro": "",
     "Why I love it": "",
@@ -169,7 +155,6 @@ window.CONTENT = {
   },
 
   // ---------- MAKEUP  (Hobbies) ----------
-  // What you love about makeup and favorite moments.
   "gen-8": {
     "Intro": "",
     "Why I love it": "",
@@ -177,7 +162,6 @@ window.CONTENT = {
   },
 
   // ---------- K-POP GROUP  (Favorites) ----------
-  // Favorite K-pop group.
   "fav-0": {
     "Intro": "",
     "Answer": "Seventeen",
@@ -185,7 +169,6 @@ window.CONTENT = {
   },
 
   // ---------- MOVIE  (Favorites) ----------
-  // Favorite movie.
   "fav-1": {
     "Intro": "",
     "Answer": "",
@@ -193,7 +176,6 @@ window.CONTENT = {
   },
 
   // ---------- SERIES  (Favorites) ----------
-  // Favorite TV series.
   "fav-2": {
     "Intro": "",
     "Answer": "",
@@ -201,7 +183,6 @@ window.CONTENT = {
   },
 
   // ---------- COLOR  (Favorites) ----------
-  // Favorite color.
   "fav-3": {
     "Intro": "",
     "Answer": "",
@@ -209,7 +190,6 @@ window.CONTENT = {
   },
 
   // ---------- ACTOR & ACTRESS  (Favorites) ----------
-  // Favorite actor or actress.
   "fav-4": {
     "Intro": "",
     "Answer": "",
@@ -217,7 +197,6 @@ window.CONTENT = {
   },
 
   // ---------- SINGER AND MUSIC  (Favorites) ----------
-  // Favorite singer or music.
   "fav-5": {
     "Intro": "",
     "Answer": "",
@@ -225,7 +204,6 @@ window.CONTENT = {
   },
 
   // ---------- BOOK  (Favorites) ----------
-  // Favorite book.
   "fav-6": {
     "Intro": "",
     "Answer": "",
@@ -233,7 +211,6 @@ window.CONTENT = {
   },
 
   // ---------- SOFT SKILLS  (Skills) ----------
-  // Your soft skills, level and examples.
   "skl-0": {
     "Intro": "",
     "Level": "",
@@ -241,44 +218,38 @@ window.CONTENT = {
   },
 
   // ---------- HARD SKILLS  (Skills) ----------
-  // Your hard skills, level and examples.
   "skl-1": {
     "Intro": "",
     "Level": "",
     "Examples": "",
   },
 
-  // ---------- VEGETABLES  (Dislikes) -->
-  // What you dislike about vegetables and why.
+  // ---------- VEGETABLES  (Dislikes) ----------
   "gen-9": {
     "Intro": "",
     "Why not": "",
     "What could change my mind": "",
   },
 
-  // ---------- BADLY WRITTEN PLOTS  (Dislikes) -->
-  // What you dislike about poorly written plots.
+  // ---------- BADLY WRITTEN PLOTS  (Dislikes) ----------
   "gen-10": {
     "Intro": "",
     "Why not": "",
     "What could change my mind": "",
   },
 
-  // ---------- MY FAMILY  (People list) -->
-  // Family member names.
+  // ---------- MY FAMILY  (People list) ----------
   "ppl-0": {
-    "Names": ["Mama", "Papa", "Ate Liza", "Kuya Marco", "Lola Nena", "Bunso Migo"],
+    "Names": ["Mama","Papa","Ate Liza","Kuya Marco","Lola Nena","Bunso Migo"],
   },
 
-  // ---------- MY FRIENDS  (People list) -->
-  // Friends' names.
+  // ---------- MY FRIENDS  (People list) ----------
   "ppl-1": {
-    "Names": ["Kiara", "Jasmine", "Paolo", "Bea", "Carlo", "Yna"],
+    "Names": ["Kiara","Jasmine","Paolo","Bea","Carlo","Yna"],
   },
 
-  // ---------- CHURCHMATES  (People list) -->
-  // Churchmates' names.
+  // ---------- CHURCHMATES  (People list) ----------
   "ppl-2": {
-    "Names": ["Ate Grace", "Kuya Ben", "Hannah", "Joshua", "Sister Ruth", "Pastor Dan"],
+    "Names": ["Ate Grace","Kuya Ben","Hannah","Joshua","Sister Ruth","Pastor Dan"],
   },
 };

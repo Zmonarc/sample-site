@@ -1,5 +1,4 @@
-// Tagalog data - translate the text in this file by hand (it is NOT auto-translated).
-// Anything you leave blank ("") falls back to the English file, so you can translate a little at a time.
+// TL data - translate by hand (not auto-translated). A blank "" falls back to English.
 /* ==========================================================
    PICTURE DESCRIPTIONS
    Text shown when someone clicks a picture.
@@ -13,18 +12,16 @@
 
    Save the file, then refresh the page.
 
-   New pictures? Add them to media/<folder> and run
-   update-media.bat to add entries here.
+   New pictures? Put them in media/<folder> and run
+   update-media.bat - it adds a blank line here for you
+   and keeps everything you already wrote.
 
-   Note: text typed on the page (as admin) overrides this
+   Note: text typed on the page (as admin) wins over this
    file. Clear it on the page to use this file again.
    ========================================================== */
 window.DESCRIPTIONS = {
 
-  // Picture descriptions — text shown when someone clicks an image.
-// Edit these in the Admin panel or this file. Admin entries override.
-
-// ---------- BROADWAY  (folder: media/broadway) ----------
+  // ---------- BROADWAY  (folder: media/broadway) ----------
   "broadway": {
     "sample 1.jpg": "Description 1",
     "sample 2.jpg": "Description 2",
@@ -179,12 +176,12 @@ window.DESCRIPTIONS = {
 
   // ---------- MY CIRCLE  (folder: media/my-circle) ----------
   "my-circle": {
-    // (no pictures yet)
+    "sample 1.jpg": "",
   },
 
   // ---------- MY WRITINGS  (folder: media/my-writings) ----------
   "my-writings": {
-    // (no pictures yet)
+    "sample 1.jpg": "",
   },
 
   // ---------- OPM  (folder: media/opm) ----------
@@ -194,6 +191,12 @@ window.DESCRIPTIONS = {
     "sample 3.jpg": "Description 3",
     "sample 4.jpg": "Description 4",
     "sample 5.jpg": "Description 5",
+  },
+
+  // ---------- PEOPLE  (folder: media/people) ----------
+  "people": {
+    "Mama.jpg": "",
+    "Papa.jpg": "",
   },
 
   // ---------- PHOTOS  (folder: media/photos) ----------
@@ -270,7 +273,7 @@ window.DESCRIPTIONS = {
 
   // ---------- UNWIND  (folder: media/unwind) ----------
   "unwind": {
-    // (no pictures yet)
+    "sample 1.jpg": "",
   },
 
   // ---------- UNWIND GAMING  (folder: media/unwind-gaming) ----------
@@ -320,12 +323,10 @@ window.DESCRIPTIONS = {
 
   // ---------- WELCOME  (folder: media/welcome) ----------
   "welcome": {
-    // (no pictures yet)
+    "sample 1.jpg": "",
   },
 
   // ---------- OTHER PHOTOS  (uploaded on the page, not in a folder) ----------
-  // Special entries for photos uploaded directly on the page (not in folders).
-  // These are used for profile and window photos in the UI.
   "_special": {
     "about": "",   // About Me - profile photo
     "slot-1": "",   // Photos window - picture 1
